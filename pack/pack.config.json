@@ -1,0 +1,47 @@
+{
+  "slug": "foloki",
+  "clientIds": [
+    "hermes",
+    "goose",
+    "openclaw",
+    "openhands",
+    "opencode",
+    "jan",
+    "anythingllm",
+    "ollama",
+    "claude",
+    "antigravity",
+    "openai",
+    "m365-copilot",
+    "grok",
+    "zed",
+    "devin",
+    "github-copilot",
+    "cursor",
+    "windsurf",
+    "lmstudio"
+  ],
+  "serverJson": {
+    "name": "io.github.Colorado-Startups/foloki",
+    "title": "Foloki",
+    "description": "Audited instrumental and SFX textures with Stable Audio 3 Medium (44.1 kHz, no vocals) on Crusoe l40",
+    "version": "0.1.0",
+    "websiteUrl": "https://github.com/Colorado-Startups/foloki",
+    "repository": {
+      "url": "https://github.com/Colorado-Startups/foloki",
+      "source": "github"
+    },
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://foloki-mcp.{subdomain}.workers.dev/mcp",
+        "variables": {
+          "subdomain": {
+            "description": "Your Cloudflare Workers subdomain",
+            "isRequired": true
+          }
+        }
+      }
+    ]
+  }
+}
