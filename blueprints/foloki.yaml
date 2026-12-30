@@ -5,7 +5,7 @@ pronunciation: "FOH-loh-kee"
 tagline: "Audited instrumental and SFX textures with Stable Audio 3 Medium (44.1 kHz, no vocals) on Crusoe l40s-48gb.1x."
 archetype: "workflow"
 repo_owner: "Colorado-Startups"
-kit_version: "1.7.0"
+kit_version: "1.9.0"
 disclosure: "AI-powered Hero Agent. Stability AI Community License covers free commercial use under US$1M annual revenue with free registration and attribution. No vocals."
 distribution:
   linux_free: true
