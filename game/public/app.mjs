@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Pure Web Standards Brand v5.10.0 light-only Sample-Mode mini-game for Foloki.
+// Pure Web Standards Brand v6.1.0 light-only Sample-Mode mini-game for Foloki.
 const AGENT = {"slug":"foloki","name":"Foloki","modelId":"stabilityai/stable-audio-3-medium","licenceId":"stability-community","revenueCapUsd":1000000,"aiLabelRequired":false,"attributionRequired":true,"miniGame":"Foley Forge"};
 
 function el(tag, attrs = {}, text) {
