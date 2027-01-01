@@ -11,6 +11,7 @@ Audited instrumental and SFX textures with Stable Audio 3 Medium (44.1 kHz, no v
 | Licence | `stability-community` (`revenue-capped`) |
 | Mini-Game | Foley Forge (Sample Mode `$0`, `0` XP) |
 | Prop | Brass Tuning Fork and Mallet |
+| 3D Model | `game/public/foloki.glb` (`1,386,856` B, `15,609` tris, `Greeting`, `Dance`, `Battle` clips) |
 | Handoffs | gameia, vidionys, songstrider |
 
 ## Run checks
